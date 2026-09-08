@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Lenders — HomePlus Mortgage</title>
+  <meta name="description" content="HomePlus staff lender directory with contacts, programs, and tier information." />
+  <link rel="icon" href="https://homeplusmortgage.com/wp-content/uploads/2021/04/homeplus-icon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,600,0,0&amp;family=Montserrat:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="lenders-site">
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="nav-logo" href="index.html"><img class="logo-white" src="assets/logo_white.png" alt="HomePlus Mortgage" /><img class="logo-color" src="assets/logo_color.png" alt="HomePlus Mortgage" /></a>
+      <button class="nav-burger" aria-label="Menu"><span></span><span></span><span></span></button>
+      <nav class="nav-links"></nav>
+    </div>
+  </header>
+
+  <main class="lenders-main">
+    <div class="wrap">
+      <div class="lender-loading" id="lenderLoading">
+        <span class="material-symbols-rounded" aria-hidden="true">progress_activity</span>
+        <p>Loading lender information…</p>
+      </div>
+
+      <section id="lenderApp" hidden>
+        <div class="lender-page-topbar">
+          <a href="company-login.html"><span aria-hidden="true">←</span> Staff Resources</a>
+          <div class="company-session-card">
+            <span>Signed in as <strong id="lenderSignedInAs">HomePlus Staff</strong></span>
+            <span class="company-role-badge" id="lenderRoleBadge">Read only</span>
+            <button id="lenderLogout" type="button">Sign out</button>
+          </div>
+        </div>
+
+        <header class="lender-hero">
+          <div>
+            <span class="kicker">Company Login</span>
+            <h1>Our Lenders</h1>
+            <p>Search one complete directory for lender contacts, programs, tier placement, fees, and access information.</p>
+          </div>
+          <div class="lender-summary">
+            <strong id="lenderTotalCount">0</strong>
+            <span>Lenders</span>
+            <small id="lenderSummaryDetail">Source updated August 21, 2026</small>
+          </div>
+        </header>
+
+        <a class="lender-guidelines-link" href="correspondent-lending-guidelines.html">
+          <span class="lender-guidelines-icon material-symbols-rounded" aria-hidden="true">menu_book</span>
+          <span class="lender-guidelines-copy">
+            <strong>Correspondent Lending Guidelines</strong>
+            <span>Fee structure, lender requirements, products, states, and contact information</span>
+          </span>
+          <span class="lender-guidelines-meta">Updated 08/21/2026 <span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></span>
+        </a>
+
+        <details class="lender-notices" id="lenderNotices">
+          <summary><span class="material-symbols-rounded" aria-hidden="true">info</span> Correspondent Lending Quick Reference <i aria-hidden="true"></i></summary>
+          <ul id="lenderNoticeList"></ul>
+        </details>
+
+        <section class="lender-workspace" aria-label="Lender directory">
+          <div class="lender-view-tabs" role="tablist" aria-label="Lender directory view">
+            <button class="active" id="lenderListView" type="button" role="tab" aria-selected="true" aria-controls="lenderTableShell" data-lender-view="list">
+              <span class="material-symbols-rounded" aria-hidden="true">format_list_bulleted</span> List view
+            </button>
+            <button id="lenderLogoView" type="button" role="tab" aria-selected="false" aria-controls="lenderLogoGallery" data-lender-view="logos">
+              <span class="material-symbols-rounded" aria-hidden="true">gallery_thumbnail</span> Logo Gallery
+            </button>
+          </div>
+          <div class="lender-toolbar">
+            <label class="lender-search">
+              <span class="material-symbols-rounded" aria-hidden="true">search</span>
+              <span class="sr-only">Search lenders</span>
+              <input id="lenderSearch" type="search" placeholder="Search lender, program, contact, or notes" autocomplete="off" />
+            </label>
+            <label>
+              <span>Tier</span>
+              <select id="lenderTierFilter"><option value="">All tiers</option></select>
+            </label>
+            <label>
+              <span>Program</span>
+              <select id="lenderProgramFilter"><option value="">All programs</option></select>
+            </label>
+            <button class="lender-clear" id="lenderClearFilters" type="button">Reset Filter</button>
+            <button class="btn btn-primary lender-add-button" id="lenderAdd" type="button" data-admin-only hidden>
+              <span class="material-symbols-rounded" aria-hidden="true">add</span> Add lender
+            </button>
+          </div>
+
+          <div class="lender-results-bar">
+            <p><strong id="lenderResultCount">0</strong> results</p>
+            <p id="lenderViewDescription">One directory combining lender profiles and tier information.</p>
+          </div>
+
+          <div class="lender-logo-gallery" id="lenderLogoGallery" role="tabpanel" aria-labelledby="lenderLogoView" hidden></div>
+
+          <div class="lender-table-shell" id="lenderTableShell" role="tabpanel" aria-labelledby="lenderListView">
+            <table class="lender-table">
+              <thead id="lenderTableHead"></thead>
+              <tbody id="lenderTableBody"></tbody>
+            </table>
+          </div>
+          <div class="lender-empty" id="lenderEmpty" hidden>
+            <span class="material-symbols-rounded" aria-hidden="true">search_off</span>
+            <h2>No lenders found</h2>
+            <p>Try changing or resetting the filters.</p>
+          </div>
+        </section>
+      </section>
+    </div>
+  </main>
+
+  <dialog class="lender-detail-dialog" id="lenderDetailDialog" aria-labelledby="lenderDetailTitle" aria-describedby="lenderDetailSubtitle">
+    <div class="lender-detail-frame">
+      <header class="lender-detail-head">
+        <div class="lender-detail-brand">
+          <div class="lender-detail-logo" id="lenderDetailLogo" aria-hidden="true"></div>
+          <div>
+            <span class="lender-detail-kicker">Lender profile</span>
+            <h2 id="lenderDetailTitle">Lender details</h2>
+            <p id="lenderDetailSubtitle">Complete lender information</p>
+          </div>
+        </div>
+        <button type="button" id="lenderDetailClose" aria-label="Close lender details">
+          <span class="material-symbols-rounded" aria-hidden="true">close</span>
+        </button>
+      </header>
+      <div class="lender-detail-content" id="lenderDetailContent"></div>
+      <footer class="lender-detail-actions">
+        <p>All lender information currently available in the portal is shown here.</p>
+        <div>
+          <button class="btn btn-ghost" id="lenderDetailCloseBottom" type="button">Close</button>
+          <button class="btn btn-primary" id="lenderDetailEdit" type="button" data-admin-only hidden>
+            <span class="material-symbols-rounded" aria-hidden="true">edit</span> Edit lender
+          </button>
+        </div>
+      </footer>
+    </div>
+  </dialog>
+
+  <dialog class="lender-dialog" id="lenderDialog" aria-labelledby="lenderDialogTitle">
+    <form id="lenderForm">
+      <div class="lender-dialog-head">
+        <div>
+          <span>Administrator</span>
+          <h2 id="lenderDialogTitle">Add lender</h2>
+        </div>
+        <button type="button" id="lenderDialogClose" aria-label="Close"><span class="material-symbols-rounded" aria-hidden="true">close</span></button>
+      </div>
+      <input id="lenderId" type="hidden" />
+      <div class="lender-form-grid">
+        <label class="wide">Lender name<input id="lenderName" name="name" required maxlength="180" /></label>
+        <input id="lenderListType" name="list_type" type="hidden" value="directory" />
+        <label>Status<select id="lenderStatus" name="status"><option>Active</option><option>Inactive</option><option>On hold</option></select></label>
+        <input id="lenderChannel" name="channel" type="hidden" />
+        <label>Tier<select id="lenderTier" name="tier">
+          <option value="">Not assigned</option>
+          <option>Correspondent Lenders</option>
+          <option>Tier 1</option>
+          <option>Tier 2</option>
+          <option>Lenders of Last Resort</option>
+        </select></label>
+        <label>Compensation<input id="lenderCompensation" name="compensation" placeholder="1.5%" /></label>
+        <label>Minimum<input id="lenderMinimum" name="minimum" placeholder="$5,000" /></label>
+        <label>Maximum<input id="lenderMaximum" name="maximum" placeholder="$25,000" /></label>
+        <label>Underwriting fee<input id="lenderUnderwritingFee" name="underwriting_fee" /></label>
+        <label>Tax fee<input id="lenderTaxFee" name="tax_fee" /></label>
+        <label>Flood fee<input id="lenderFloodFee" name="flood_fee" /></label>
+        <label>Doc draw fee<input id="lenderDocDrawFee" name="doc_draw_fee" /></label>
+        <label class="wide">Programs<input id="lenderPrograms" name="programs" placeholder="Conventional, FHA, VA, Jumbo" /></label>
+        <label class="wide">States<input id="lenderStates" name="states" placeholder="CA, AZ, TX" /></label>
+        <label>NMLS<input id="lenderNmls" name="nmls" /></label>
+        <label>Contact name<input id="lenderContactName" name="contact_name" /></label>
+        <label>Email<input id="lenderEmail" name="email" type="email" /></label>
+        <label>Phone<input id="lenderPhone" name="phone" /></label>
+        <label class="wide">Website<input id="lenderWebsite" name="website" type="text" /></label>
+        <h3 class="lender-form-section-title">Vendor login</h3>
+        <label class="wide">Portal URL<input id="lenderPortalUrl" name="portal_url" type="text" /></label>
+        <label>Portal username<input id="lenderPortalUsername" name="portal_username" autocomplete="off" /></label>
+        <label>Account, customer, or sponsor ID<input id="lenderPortalAccountId" name="portal_account_id" autocomplete="off" /></label>
+        <label class="wide">Portal password
+          <span class="lender-password-input">
+            <input id="lenderPortalPassword" name="portal_password" type="password" autocomplete="new-password" />
+            <button id="lenderPortalPasswordToggle" type="button">Show</button>
+          </span>
+        </label>
+        <label class="wide">Access instructions<textarea id="lenderPortalAccessNotes" name="portal_access_notes" rows="4"></textarea></label>
+        <label class="wide">Notes<textarea id="lenderNotes" name="notes" rows="5"></textarea></label>
+      </div>
+      <p class="lender-form-error" id="lenderFormError" role="alert" hidden></p>
+      <div class="lender-dialog-actions">
+        <button class="btn btn-ghost" id="lenderCancel" type="button">Cancel</button>
+        <button class="btn btn-primary" type="submit">Save lender</button>
+      </div>
+    </form>
+  </dialog>
+
+  <footer class="footer" data-shared-footer></footer>
+  <script src="js/main.js"></script>
+  <script src="js/lenders.js"></script>
+</body>
+</html>

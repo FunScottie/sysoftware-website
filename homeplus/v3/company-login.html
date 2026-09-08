@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Company Login — HomePlus Mortgage</title>
+  <meta name="description" content="Secure HomePlus staff access to lender information, company guidance, and internal resources." />
+  <link rel="icon" href="https://homeplusmortgage.com/wp-content/uploads/2021/04/homeplus-icon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,600,0,0&amp;family=Montserrat:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="company-login-site">
+
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="nav-logo" href="index.html"><img class="logo-white" src="assets/logo_white.png" alt="HomePlus Mortgage" /><img class="logo-color" src="assets/logo_color.png" alt="HomePlus Mortgage" /></a>
+      <button class="nav-burger" aria-label="Menu"><span></span><span></span><span></span></button>
+      <nav class="nav-links"></nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="company-login-auth" id="companyLoginPanel">
+      <div class="wrap company-login-auth-grid">
+        <div class="company-login-intro">
+          <span class="kicker">HomePlus Staff Portal</span>
+          <h1>Company Login</h1>
+          <p>Sign in to access current lender information, company guidance, and staff resources.</p>
+          <ul>
+            <li><span class="material-symbols-rounded" aria-hidden="true">account_balance</span>Current lender programs and pricing information</li>
+            <li><span class="material-symbols-rounded" aria-hidden="true">verified_user</span>Compliance guidance, company procedures, and how-to guides</li>
+            <li><span class="material-symbols-rounded" aria-hidden="true">groups</span>HR resources, forms, and staff contacts</li>
+          </ul>
+        </div>
+
+        <section class="company-login-card" aria-labelledby="companyLoginHeading">
+          <div class="company-login-card-head">
+            <span class="company-login-lock material-symbols-rounded" aria-hidden="true">lock</span>
+            <div>
+              <span>Secure staff portal</span>
+              <h2 id="companyLoginHeading">Sign in to continue</h2>
+            </div>
+          </div>
+          <form id="companyLoginForm" novalidate>
+            <label for="companyUsername">Username</label>
+            <input id="companyUsername" name="username" type="text" autocomplete="username" autocapitalize="none" required />
+            <label for="companyPassword">Password</label>
+            <input id="companyPassword" name="password" type="password" autocomplete="current-password" required />
+            <p class="company-login-error" id="companyLoginError" role="alert" hidden></p>
+            <button class="btn btn-primary" type="submit">Sign In <span class="arrow" aria-hidden="true">→</span></button>
+          </form>
+          <p class="company-login-prototype">Need help signing in? Contact your HomePlus administrator.</p>
+        </section>
+      </div>
+    </section>
+
+    <section class="company-dashboard" id="companyDashboard" hidden>
+      <div class="wrap">
+        <div class="company-dashboard-bar">
+          <div>
+            <span class="kicker">Company Login</span>
+            <h1>Staff Resources</h1>
+            <p>Select a section to find the information you need.</p>
+          </div>
+          <div class="company-session-card">
+            <span>Signed in as <strong id="companySignedInAs">HomePlus Staff</strong></span>
+            <span class="company-role-badge" id="companyRoleBadge">Read only</span>
+            <button id="companyLogout" type="button">Sign out</button>
+          </div>
+        </div>
+
+        <section class="company-howto-feature" aria-labelledby="companyHowToHeading">
+          <div class="company-howto-copy">
+            <span class="company-howto-icon material-symbols-rounded" aria-hidden="true">menu_book</span>
+            <div>
+              <span class="company-howto-kicker">Quick answers</span>
+              <h2 id="companyHowToHeading">How-To Guides</h2>
+              <p>Find clear, step-by-step help for common tasks, systems, and HomePlus workflows.</p>
+            </div>
+          </div>
+          <div class="company-howto-directory" aria-label="Popular how-to guide topics">
+            <span class="company-howto-directory-label">Popular topics</span>
+            <ul>
+              <li><span class="material-symbols-rounded" aria-hidden="true">description</span>Loan setup &amp; submission</li>
+              <li><span class="material-symbols-rounded" aria-hidden="true">search</span>Lender &amp; program research</li>
+              <li><span class="material-symbols-rounded" aria-hidden="true">campaign</span>Marketing &amp; compliance requests</li>
+              <li><span class="material-symbols-rounded" aria-hidden="true">support_agent</span>Technology &amp; account help</li>
+            </ul>
+          </div>
+        </section>
+
+        <div class="company-resource-grid">
+          <article class="company-resource-card company-resource-card-primary">
+            <div class="company-resource-card-top">
+              <span class="company-resource-icon material-symbols-rounded" aria-hidden="true">account_balance</span>
+              <span class="company-resource-status" id="lenderCardUpdated">Last Updated: 09/05/2026</span>
+            </div>
+            <h2>Our Lenders</h2>
+            <p>The current lender list with program availability, key status information, rates, and important lending notes.</p>
+            <ul>
+              <li>Lender status and availability</li>
+              <li>Rates and program details</li>
+              <li>Weekly updates</li>
+            </ul>
+            <a class="company-card-link" href="lenders.html">Open lender lists <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="company-resource-card">
+            <div class="company-resource-card-top">
+              <span class="company-resource-icon material-symbols-rounded" aria-hidden="true">verified_user</span>
+              <span class="company-resource-status">Reference</span>
+            </div>
+            <h2>Compliance</h2>
+            <p>Clear guidance for advertising, licensing, required disclosures, and other compliance responsibilities.</p>
+            <ul>
+              <li>Advertising guidelines</li>
+              <li>Required disclosures</li>
+              <li>Compliance contacts</li>
+            </ul>
+          </article>
+
+          <article class="company-resource-card">
+            <div class="company-resource-card-top">
+              <span class="company-resource-icon material-symbols-rounded" aria-hidden="true">description</span>
+              <span class="company-resource-status">Company guide</span>
+            </div>
+            <h2>Company Policy &amp; Procedures</h2>
+            <p>HomePlus operational standards, internal workflows, procedures, and company reference material.</p>
+            <ul>
+              <li>Company policies</li>
+              <li>Process and workflow guides</li>
+              <li>Operational checklists</li>
+            </ul>
+          </article>
+
+          <article class="company-resource-card">
+            <div class="company-resource-card-top">
+              <span class="company-resource-icon material-symbols-rounded" aria-hidden="true">groups</span>
+              <span class="company-resource-status">Staff resources</span>
+            </div>
+            <h2>HR <small>Human Resources</small></h2>
+            <p>Staff information for benefits, payroll, time off, workplace resources, and HR contacts.</p>
+            <ul>
+              <li>Benefits and payroll</li>
+              <li>Time-off information</li>
+              <li>HR forms and contacts</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="company-dashboard-note">
+          <span class="material-symbols-rounded" aria-hidden="true">info</span>
+          <p>Company resources are maintained by HomePlus. Contact your administrator if information needs to be updated.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" data-shared-footer></footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/company-login.js"></script>
+</body>
+</html>

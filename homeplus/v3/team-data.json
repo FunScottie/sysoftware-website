@@ -1003,5 +1003,21 @@
     "contactDetails": "P: 949-445-8766\nC: 714-720-3788\nF: 877-217-9152\nmybarra@homeplusmortgage.com",
     "slug": "manuel-ybarra",
     "photo": "assets/team/manuel-ybarra.webp"
+  },
+  {
+    "name": "Oreo",
+    "title": "Office Pug",
+    "profileType": "office-pug",
+    "nmls": "",
+    "photoSource": "https://homeplus-mortgage-preview.funscotty.chatgpt.site/assets/team/oreo-office-pug.png",
+    "email": "",
+    "applicationUrl": "",
+    "documentUploadUrl": "",
+    "bio": "Oreo serves as HomePlus Mortgage’s Office Pug, a position she accepted after a rigorous interview involving several treats and one very convincing head tilt. She frequently accompanies Lisa to the office, where her responsibilities include supervising sunny patches, conducting routine snack inspections, and making the rounds for back scratches. Known for maintaining a demanding schedule of sunbathing, strategic naps, and morale-boosting visits, Oreo believes every meeting should include a treat break and every chair is improved by a pug nearby. When she is not wandering the office to check on her coworkers, she can usually be found sleeping through market updates or quietly wondering why lunch has not started yet. Her lending license remains pending, but her ability to close the distance between herself and an unattended snack is unmatched.",
+    "licenseDetails": "HomePlus Office Pug · Morale Department",
+    "address": "",
+    "contactDetails": "",
+    "slug": "oreo",
+    "photo": "assets/team/oreo-office-pug.png"
   }
 ]

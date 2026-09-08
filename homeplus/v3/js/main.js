@@ -28,6 +28,7 @@
         </div>
       </div>
       <a class="nav-primary-link${active(["resources.html"])}" href="${root}resources.html">Resources</a>
+      <a class="nav-primary-link nav-company-login${active(["company-login.html", "lenders.html", "correspondent-lending-guidelines.html"])}" href="${root}company-login.html">Company Login</a>
       <div class="nav-group">
         <button class="nav-group-trigger${active(companyPages)}" type="button" aria-expanded="false">
           <span>About Us</span><i aria-hidden="true"></i>
@@ -41,6 +42,7 @@
         </div>
       </div>
       <a class="nav-quote-link" href="${quoteUrl}">Get a Free Quote</a>
+      <a class="nav-license-link" href="#licenses">Licenses</a>
       <a class="nav-phone" href="tel:8008107587">800.810.PLUS</a>
       <a class="nav-join-cta${active(["join-the-team.html"])}" href="${root}join-the-team.html">
         <span>Join the Team</span><span class="nav-join-arrow" aria-hidden="true">→</span>
@@ -62,6 +64,16 @@
           <img class="f-logo" src="${root}assets/logo_white.png" alt="HomePlus Mortgage" />
           <p>Our mission is to provide our customers with the highest level of customer service and a competitive mortgage rate and term.</p>
         </div>
+        <section class="footer-license" id="licenses" aria-labelledby="license-heading">
+          <div>
+            <h4 id="license-heading">License Information</h4>
+            <p class="footer-license-company">HomePlus Corporation dba HomePlus Mortgage</p>
+          </div>
+          <div class="footer-license-details">
+            <p class="footer-license-ids"><strong>NMLS #78669</strong><span aria-hidden="true">·</span><strong>CA DRE #01426454</strong></p>
+            <p>California Real Estate Broker</p>
+          </div>
+        </section>
         <div class="footer-top">
           <div>
             <h4>Corporate Headquarters</h4>
@@ -94,11 +106,12 @@
               <li><a href="${root}reviews.html">Reviews</a></li>
               <li><a href="${root}join-the-team.html">Join the Team</a></li>
               <li><a href="${root}contact.html">Contact</a></li>
+              <li><a href="${root}company-login.html">Company Login</a></li>
             </ul>
           </div>
         </div>
         <div class="footer-legal">
-          <p>© ${new Date().getFullYear()} HomePlus Corporation dba HomePlus Mortgage · NMLS 78669 · Real Estate Broker, CA DRE License #01426454</p>
+          <p>© ${new Date().getFullYear()} HomePlus Corporation dba HomePlus Mortgage</p>
           <div class="footer-legal-links">
             <a href="https://www.nmlsconsumeraccess.org" target="_blank" rel="noopener">NMLS Consumer Access</a>
             <a href="https://homeplusmortgage.com/legal/" target="_blank" rel="noopener">State &amp; Federal Disclosures / Licenses</a>

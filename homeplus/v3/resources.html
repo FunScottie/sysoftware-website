@@ -54,8 +54,29 @@
         <a href="#prepare">Pre-approval checklist</a>
         <a href="#documents">Documents</a>
         <a href="#process">Loan process</a>
+        <a href="#videos">Video library</a>
       </div>
     </nav>
+
+    <!-- TEMPORARY AI VIDEO LIBRARY MOCKUP: remove before public launch until the first videos are complete. -->
+    <section id="videos" class="section video-library-preview">
+      <div class="wrap video-library-preview-layout">
+        <div class="reveal">
+          <span class="kicker">Coming to HomePlus</span>
+          <h2 class="h2">HomePlus Video Library</h2>
+          <p class="resource-intro">Helpful mortgage insights, market updates, and HomePlus news from Phil and the team—all in one place.</p>
+          <a class="btn btn-primary" href="video-library.html">Preview the Video Library <span class="arrow">→</span></a>
+        </div>
+        <a class="video-preview-card reveal" href="video-library.html" aria-label="Preview the HomePlus Video Library">
+          <img src="assets/phil-ai-twin-video-thumbnail-black-shirt.png" alt="Phil Pizzino in the HomePlus Video Library preview" />
+          <span class="video-preview-shade"></span>
+          <span class="video-preview-eyebrow">HomePlus Video Library</span>
+          <span class="video-preview-title">Mortgage rates are only part of the story.</span>
+          <span class="video-play" aria-hidden="true"></span>
+          <span class="video-preview-caption">Watch Phil's update</span>
+        </a>
+      </div>
+    </section>
 
     <section id="calculator" class="section section-lt tint">
       <div class="wrap calculator-layout">
@@ -103,7 +124,8 @@
           <button class="checklist-reset" id="preapprovalReset" type="button">Clear checklist</button>
         </div>
         <fieldset class="preapproval-checklist reveal" id="preapprovalChecklist">
-          <legend>Pre-approval readiness checklist</legend>
+          <legend class="visually-hidden">Pre-approval checklist</legend>
+          <div class="preapproval-checklist-heading" aria-hidden="true">Pre-approval checklist</div>
           <label class="preapproval-item"><input type="checkbox" data-checklist-item /><span class="preapproval-check" aria-hidden="true"></span><span><strong>Goal and timing</strong><small>Purchase or refinance, property type, preferred area, and expected timeline.</small></span></label>
           <label class="preapproval-item"><input type="checkbox" data-checklist-item /><span class="preapproval-check" aria-hidden="true"></span><span><strong>Comfortable budget</strong><small>A target price range, down payment, and monthly payment you can sustain.</small></span></label>
           <label class="preapproval-item"><input type="checkbox" data-checklist-item /><span class="preapproval-check" aria-hidden="true"></span><span><strong>Identity and address history</strong><small>Government-issued identification and approximately two years of residence history.</small></span></label>
