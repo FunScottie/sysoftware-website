@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>FlareCare — Track Pain. Understand Patterns.</title>
-  <meta name="description" content="FlareCare Tracker is a health companion for tracking chronic pain, symptoms, and flare-ups. Log pain levels, identify triggers, visualize trends, and generate doctor-ready reports.">
-  <meta property="og:title" content="FlareCare — Track Pain. Understand Patterns.">
-  <meta property="og:description" content="A companion for tracking chronic pain and flare-ups so patterns are easier to spot and easier to explain to your healthcare team.">
-  <meta property="og:image" content="assets/FlareCare/app-icon.png">
+  <title>Mosswell: Check in gently. Understand your body.</title>
+  <meta name="description" content="Mosswell is a gentle daily journal for chronic pain, illness and recovery. Track pain, mood and energy with Moss, your sloth companion. No account required.">
+  <meta property="og:title" content="Mosswell: Check in gently. Understand your body.">
+  <meta property="og:description" content="Slow down, check in and understand your body with Mosswell. Private pain tracking, energy pacing and reports for your next appointment.">
+  <meta property="og:image" content="/assets/Mosswell/app-icon.png">
   <meta property="og:type" content="website">
-  <link rel="icon" type="image/png" href="assets/FlareCare/app-icon.png">
+  <link rel="icon" type="image/png" href="/assets/Mosswell/app-icon.png">
   <style>
     /* ─── Reset & Base ──────────────────────────────── */
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -22,7 +22,7 @@
       --text: #e8f0f7;
       --text-muted: #8a9db0;
       --accent: #3b82f6;
-      /* FlareCare brand colors */
+      /* Mosswell brand colors */
       --teal: #06b6d4;
       --teal-light: #22d3ee;
       --emerald: #10b981;
@@ -486,6 +486,20 @@
     @media (max-width: 480px) {
       .nav-links { display: none; }
     }
+
+    .feature-card p {font-size:16px;}
+    .device-tabs {display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-bottom:28px;}
+    .device-tabs button {font:inherit;color:var(--text);background:var(--surface);border:1px solid var(--border);border-radius:100px;padding:10px 24px;cursor:pointer;}
+    .device-tabs button[aria-pressed="true"] {background:#236963;border-color:#8fc4ae;}
+    button:focus-visible,a:focus-visible {outline:3px solid #8fc4ae;outline-offset:4px;}
+    .device-gallery[hidden] {display:none;}
+    .screenshot-item img {aspect-ratio:auto;background:#1c5350;}
+    .screenshot-item figcaption {padding:14px 18px;font-size:16px;}
+    .subscription-note {font-size:15px;color:var(--text-muted);margin-top:28px;}
+    :root {--teal:#72baa9;--teal-light:#9dd7c5;--emerald:#407d69;--emerald-light:#91bf9f;}
+    @media(max-width:760px) {.hero-showcase {min-height:0;order:0;} .hero {padding-top:100px;gap:32px;} .screenshots-grid {grid-template-columns:repeat(2,minmax(0,1fr));}}
+    @media(max-width:480px) {.screenshots-grid {grid-template-columns:1fr;} .nav-center {font-size:13px;}}
+    @media(prefers-reduced-motion:reduce) {html {scroll-behavior:auto;} * {animation:none!important;transition:none!important;}}
   </style>
 </head>
 <body>
@@ -496,7 +510,7 @@
       <a href="/" class="nav-brand"><span class="sy">SY</span> Software</a>
       <div class="nav-center">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
-        <span class="nav-app-name"><img src="assets/FlareCare/app-icon.png" alt="" class="app-icon">FlareCare</span>
+        <span class="nav-app-name"><img src="/assets/Mosswell/app-icon.png" alt="" class="app-icon">Mosswell</span>
       </div>
       <div class="nav-links">
         <a href="#features">Features</a>
@@ -513,29 +527,29 @@
   <section class="hero">
     <div>
       <div class="hero-app-lockup">
-        <img src="assets/FlareCare/app-icon.png" alt="" class="hero-app-icon">
+        <img src="/assets/Mosswell/app-icon.png" alt="" class="hero-app-icon">
         <div>
           <div class="hero-eyebrow">
-            <span class="dot"></span> Live on the App Store
+            Meet Mosswell 2.0
           </div>
         </div>
       </div>
-      <h1>Track pain. <span class="teal">Understand patterns.</span></h1>
-      <p>FlareCare Tracker is a health companion for managing chronic pain and flare-ups. Log daily symptoms, identify triggers, visualize trends, and generate doctor-ready reports to share with your care team.</p>
+      <h1>Slow down. Check in. <span class="teal">Understand your body.</span></h1>
+      <p>Meet Mosswell, formerly FlareCare. A gentle daily journal for chronic pain, illness and recovery, with Moss, your calm sloth companion. Check in in about 10 seconds, pace your energy and bring a clearer picture to your next appointment. No account or sign-in required.</p>
       <div class="hero-cta">
         <a href="https://apps.apple.com/us/app/flarecare-tracker/id6755164104" target="_blank" rel="noopener" class="btn-hero btn-primary">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
           App Store
         </a>
-        <a href="/" class="btn-hero btn-secondary">&larr; Back to SY Software</a>
+        <a href="/" class="btn-hero btn-secondary">Back to SY Software</a>
       </div>
     </div>
-    <div class="hero-showcase" aria-label="FlareCare app screenshots">
+    <div class="hero-showcase" aria-label="Mosswell app screenshots">
       <div class="phone-frame primary">
-        <img src="assets/FlareCare/bodymap.png" alt="FlareCare body map tracking interface">
+        <img src="/assets/Mosswell/iphone/01-today.webp" alt="Mosswell Today screen with Moss and the daily spoon energy budget">
       </div>
       <div class="phone-frame secondary" aria-hidden="true">
-        <img src="assets/FlareCare/insights.png" alt="">
+        <img src="/assets/Mosswell/iphone/02-trends.webp" alt="">
       </div>
     </div>
   </section>
@@ -543,84 +557,36 @@
   <!-- ─── Features ─────────────────────────────────── -->
   <section class="features" id="features">
     <div class="features-header">
-      <h2>Built for clarity.</h2>
-      <p>Every feature is designed to help you understand your pain patterns and explain them clearly to your healthcare team.</p>
+      <h2>A little check-in. A clearer picture.</h2>
+      <p>Made for arthritis, rheumatoid arthritis, lupus, fibromyalgia, migraine, and recovery from surgery or injury. A home-screen widget shows your streak and starts today’s check-in in one tap.</p>
     </div>
 
-    <div class="features-grid">
-
-      <div class="feature-card">
-        <div class="feature-icon">🗺️</div>
-        <h3>Body Map Logging</h3>
-        <p>Tap any joint to instantly rate pain levels. Quickly log the quality of pain (sharp, aching, burning), plus energy, mood, stress, and sleep in seconds.</p>
-      </div>
-
-      <div class="feature-card">
-        <div class="feature-icon">📊</div>
-        <h3>Trend Visualization</h3>
-        <p>View charts showing pain patterns across days and weeks. Toggle between overall pain and specific body parts to spot what triggers your flares.</p>
-      </div>
-
-      <div class="feature-card">
-        <div class="feature-icon">📈</div>
-        <h3>Symptom Tracking</h3>
-        <p>Log comprehensive symptom data: pain location and intensity, triggers, medications, energy levels, mood, stress, and sleep quality all in one place.</p>
-      </div>
-
-      <div class="feature-card">
-        <div class="feature-icon">📄</div>
-        <h3>Doctor-Ready Reports</h3>
-        <p>Export PDF reports of your symptoms and patterns in seconds. Give your care team the data-backed information they need to make better treatment decisions.</p>
-      </div>
-
-      <div class="feature-card">
-        <div class="feature-icon">🎯</div>
-        <h3>Condition Profiles</h3>
-        <p>Personalized setup for rheumatoid arthritis, lupus, fibromyalgia, and other conditions. Pre-selected body parts and tracking recommendations tailored to your needs.</p>
-      </div>
-
-      <div class="feature-card">
-        <div class="feature-icon">🔒</div>
-        <h3>Privacy First</h3>
-        <p>Your health data stays on your device. No ads, no trackers, no third-party data sharing. Complete control over your personal health information.</p>
-      </div>
-
+    <div class="features-grid"><article class="feature-card"><h3>10-second check-in</h3><p>Pick your mood, rate pain and fatigue, or tap body areas to rate each one from 0 to 10. Entries save automatically. Add sleep, stress, morning stiffness, triggers, notes or a voice note when you have the energy.</p></article>
+<article class="feature-card"><h3>Pace your energy with spoons</h3><p>Set your daily energy budget, then tap activities as you do them. A shower, cooking and work all count. Resting gives a spoon back. Moss keeps you company on the rough days and celebrates your streaks.</p></article>
+<article class="feature-card"><h3>What affects your pain · Pro</h3><p>Compare days with and without sleep, stress, mood, weather and other factors. Explore pain charts, automatic flare detection and whether overspending energy lines up with a harder next day. These are patterns, not proof of cause.</p></article>
+<article class="feature-card"><h3>Reports for your next appointment</h3><p>Create a readable summary of average and peak pain, fatigue, stiffness and affected areas. Free users can export a 7-day PDF summary. Pro adds full reports and appointment mode for the dates since your last visit.</p></article>
+<article class="feature-card"><h3>Surgery & Injury Recovery</h3><p>Count down to a procedure and track post-op days and weeks. Use a recovery checklist for PT, icing, a sling or brace and range of motion, plus one-tap logging for as-needed pain medication. Select this condition in onboarding or Settings.</p></article>
+<article class="feature-card"><h3>Private by design</h3><p>Your journal stays on your device. No account, no sign-in, no ads and no app iCloud sync. You choose when to export a report and who receives it. Your health data is never sold.</p></article>
+<article class="feature-card"><h3>Apple Health, weather and medication</h3><p>Set daily, weekly or as-needed medication reminders. Optional integrations read sleep from Apple Health, write pain and fatigue scores to it, and attach local temperature, barometric pressure and humidity to entries.</p></article>
+<article class="feature-card"><h3>On-device weekly summaries · Pro</h3><p>Get a short weekly summary generated with Apple’s Foundation Models framework, plus medication adherence and weekly reflection prompts. AI summaries require a supported device with Apple Intelligence enabled.</p></article>
     </div>
   </section>
 
   <!-- ─── Screenshots ──────────────────────────────── -->
   <section class="screenshots" id="screenshots">
     <div class="screenshots-header">
-      <h2>Inside FlareCare.</h2>
-      <p>A visual walk through the app's core features and workflow.</p>
+      <h2>Inside Mosswell.</h2>
+      <p>Explore the new layouts for iPhone, iPad and iPhone Duo, with Moss alongside you.</p>
     </div>
 
-    <div class="screenshots-grid">
-      <div class="screenshot-item">
-        <img src="assets/FlareCare/onboarding1.png" alt="FlareCare welcome screen">
-      </div>
-      <div class="screenshot-item">
-        <img src="assets/FlareCare/bodymap.png" alt="FlareCare body map interface">
-      </div>
-      <div class="screenshot-item">
-        <img src="assets/FlareCare/trends1.png" alt="FlareCare pain trend chart">
-      </div>
-      <div class="screenshot-item">
-        <img src="assets/FlareCare/history1.png" alt="FlareCare symptom history">
-      </div>
-      <div class="screenshot-item">
-        <img src="assets/FlareCare/insights.png" alt="FlareCare pattern insights">
-      </div>
-      <div class="screenshot-item">
-        <img src="assets/FlareCare/doctorreport.png" alt="FlareCare doctor report">
-      </div>
-    </div>
+    <div class="device-tabs" role="group" aria-label="Screenshot device"><button type="button" aria-pressed="true" data-device="iphone">iPhone</button><button type="button" aria-pressed="false" data-device="ipad">iPad</button><button type="button" aria-pressed="false" data-device="duo-1398x2034">iPhone Duo</button></div><div class="screenshots-grid device-gallery" data-gallery="iphone"><figure class="screenshot-item"><img src="/assets/Mosswell/iphone/01-today.webp" alt="Mosswell today and energy budget on iPhone" loading="lazy"><figcaption>Today and energy budget</figcaption></figure><figure class="screenshot-item"><img src="/assets/Mosswell/iphone/02-trends.webp" alt="Mosswell pain factors and patterns on iPhone" loading="lazy"><figcaption>Pain factors and patterns</figcaption></figure><figure class="screenshot-item"><img src="/assets/Mosswell/iphone/03-report.webp" alt="Mosswell doctor-ready report on iPhone" loading="lazy"><figcaption>Doctor-ready report</figcaption></figure><figure class="screenshot-item"><img src="/assets/Mosswell/iphone/04-history.webp" alt="Mosswell journal history on iPhone" loading="lazy"><figcaption>Journal history</figcaption></figure><figure class="screenshot-item"><img src="/assets/Mosswell/iphone/05-trends-charts.webp" alt="Mosswell pain trend charts on iPhone" loading="lazy"><figcaption>Pain trend charts</figcaption></figure><figure class="screenshot-item"><img src="/assets/Mosswell/iphone/06-recovery.webp" alt="Mosswell surgery and injury recovery on iPhone" loading="lazy"><figcaption>Surgery and injury recovery</figcaption></figure></div><div class="screenshots-grid device-gallery" data-gallery="ipad" hidden><figure class="screenshot-item"><img src="/assets/Mosswell/ipad/01-today.webp" alt="Mosswell today and energy budget on iPad" loading="lazy"><figcaption>Today and energy budget</figcaption></figure><figure class="screenshot-item"><img src="/assets/Mosswell/ipad/02-trends.webp" alt="Mosswell pain factors and patterns on iPad" loading="lazy"><figcaption>Pain factors and patterns</figcaption></figure><figure class="screenshot-item"><img src="/assets/Mosswell/ipad/03-report.webp" alt="Mosswell doctor-ready report on iPad" loading="lazy"><figcaption>Doctor-ready report</figcaption></figure><figure class="screenshot-item"><img src="/assets/Mosswell/ipad/04-history.webp" alt="Mosswell journal history on iPad" loading="lazy"><figcaption>Journal history</figcaption></figure><figure class="screenshot-item"><img src="/assets/Mosswell/ipad/05-trends-charts.webp" alt="Mosswell pain trend charts on iPad" loading="lazy"><figcaption>Pain trend charts</figcaption></figure><figure class="screenshot-item"><img src="/assets/Mosswell/ipad/06-recovery.webp" alt="Mosswell surgery and injury recovery on iPad" loading="lazy"><figcaption>Surgery and injury recovery</figcaption></figure></div><div class="screenshots-grid device-gallery" data-gallery="duo-1398x2034" hidden><figure class="screenshot-item"><img src="/assets/Mosswell/duo-1398x2034/01-today.webp" alt="Mosswell today and energy budget on iPhone Duo" loading="lazy"><figcaption>Today and energy budget</figcaption></figure><figure class="screenshot-item"><img src="/assets/Mosswell/duo-1398x2034/02-trends.webp" alt="Mosswell pain factors and patterns on iPhone Duo" loading="lazy"><figcaption>Pain factors and patterns</figcaption></figure><figure class="screenshot-item"><img src="/assets/Mosswell/duo-1398x2034/03-report.webp" alt="Mosswell doctor-ready report on iPhone Duo" loading="lazy"><figcaption>Doctor-ready report</figcaption></figure><figure class="screenshot-item"><img src="/assets/Mosswell/duo-1398x2034/04-history.webp" alt="Mosswell journal history on iPhone Duo" loading="lazy"><figcaption>Journal history</figcaption></figure><figure class="screenshot-item"><img src="/assets/Mosswell/duo-1398x2034/05-trends-charts.webp" alt="Mosswell pain trend charts on iPhone Duo" loading="lazy"><figcaption>Pain trend charts</figcaption></figure><figure class="screenshot-item"><img src="/assets/Mosswell/duo-1398x2034/06-recovery.webp" alt="Mosswell surgery and injury recovery on iPhone Duo" loading="lazy"><figcaption>Surgery and injury recovery</figcaption></figure></div>
   </section>
 
+<section class="features" id="pro"><div class="features-header"><h2>Start free. Go further with Pro.</h2><p>Daily tracking and a 7-day PDF summary are available free. Mosswell Pro unlocks full Trends, Insights, full reports and on-device AI weekly summaries.</p></div><div class="features-grid"><article class="feature-card"><h3>The same app, a new name</h3><p>FlareCare is now Mosswell, with a new sloth companion and more ways to understand your days. Your existing in-app purchases remain associated with the same app.</p></article><article class="feature-card"><h3>Choose your Pro option</h3><p>Monthly, yearly with a 7-day free trial for new subscribers, or a one-time lifetime purchase. Find Subscription in Settings, or open Trends, Insights or Report. Restore Purchases is available on the paywall and in Settings. The introductory paywall can be closed to continue free.</p></article></div><p class="subscription-note">Payment is charged to your Apple Account at confirmation. Subscriptions renew automatically unless cancelled at least 24 hours before the current period ends. Renewal is charged within 24 hours before the end of the current period. Manage or cancel in your App Store account settings. Any unused portion of a free trial is forfeited when you purchase a subscription. <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a>.</p></section>
   <!-- ─── CTA ──────────────────────────────────────── -->
   <section class="cta-section">
     <h2>Start tracking today.</h2>
-    <p>Available now on iOS. Track your pain patterns and take control of your health.</p>
+    <p>A gentle journal for your days, at your pace. Mosswell is a personal tracking tool. It does not provide medical advice, diagnosis or treatment. Always talk to your doctor about your symptoms and treatment.</p>
     <div class="cta-buttons">
       <a href="https://apps.apple.com/us/app/flarecare-tracker/id6755164104" target="_blank" rel="noopener" class="btn-hero btn-primary">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
@@ -632,7 +598,7 @@
 
   <!-- ─── Footer ───────────────────────────────────── -->
   <footer>
-    <a href="/">← Back to SY Software</a>
+    <a href="/">Back to SY Software</a>
     <br style="margin-bottom: 8px;">
     <a href="/flarecare/privacy/">Privacy Policy</a>
     <a href="mailto:support@sysoftware.com">Support</a>
@@ -640,5 +606,11 @@
   </footer>
 
   <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+<script>
+document.querySelectorAll('[data-device]').forEach(button => button.addEventListener('click', () => {
+  document.querySelectorAll('[data-device]').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+  document.querySelectorAll('[data-gallery]').forEach(gallery => { gallery.hidden = gallery.dataset.gallery !== button.dataset.device; });
+}));
+</script>
 </body>
 </html>
